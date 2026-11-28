@@ -1,0 +1,50 @@
+{
+  "name": "@farguts/store",
+  "version": "0.0.8",
+  "description": "A lightweight, pluggable store for applications that need to retain messages, records, events, contacts, and application state without keeping every item in memory",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [ "lib/*", "CHANGELOG.md" ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "prepare": "tsc",
+    "test": "npx ts-node ./test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farguts/store.git"
+  },
+  "keywords": [ "store", "message-store", "message-cache", "whatsap", "baileys" ],
+  "author": "Farguts Native",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/farguts-native/store/issues"
+  },
+  "homepage": "https://github.com/farguts-native/store#readme",
+  "peerDependencies": {
+    "better-sqlite3": "~12.1.1",
+    "mongodb": "~4.9.0",
+    "mysql2": "~3.12.0",
+    "pg": "8.13.1"
+  },
+  "peerDependenciesMeta": {
+    "better-sqlite3": {
+      "optional": true
+    },
+    "mongodb": {
+      "optional": true
+    },
+    "mysql2": {
+      "optional": true
+    },
+    "pg": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/bytes": "^3.1.5",
+    "typedoc": "^0.28.5",
+    "typescript": "^5.8.2"
+  }
+}
